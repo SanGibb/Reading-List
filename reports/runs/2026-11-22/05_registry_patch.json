@@ -1,0 +1,147 @@
+{
+  "run_id": "2026-11-22",
+  "branch_assignments": [
+    {
+      "candidate_id": "CAND-0001",
+      "primary_branch": "D",
+      "secondary_branches": [
+        "E"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "World-action/latent-action policy method."
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "primary_branch": "D",
+      "secondary_branches": [
+        "E"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "World-action/latent-action policy method."
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "primary_branch": "E",
+      "secondary_branches": [
+        "D"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "Reusable evaluation infrastructure is the primary contribution."
+    }
+  ],
+  "taxonomy_change_proposals": [],
+  "registry_additions": [
+    {
+      "candidate_id": "CAND-0001",
+      "branch": "D",
+      "deep_dive_path": "paper_reads/D_vla_world_action_models/sala-2026.md",
+      "paper": {
+        "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
+        "year": 2026,
+        "venue": "arXiv",
+        "url": "https://arxiv.org/abs/2611.17110",
+        "data": "RoboTwin 2.0: 27,000 action-free ARX-X5 trajectories and 2,500 Aloha-AgileX trajectories; real world: 2,678 equivalent human-video hours and 888 robot hours.",
+        "method": "SoftVQ latent-action tokenizer aligns unpaired human and robot clips through language-derived soft neighborhoods, then trains a pi0-style action expert with latent-action and flow-matching supervision.",
+        "task": "Transfer action semantics from unpaired human video into bimanual and 63-DoF humanoid control.",
+        "novelty": "Grounds robot latent actions in control while using language to align action neighborhoods across embodiments without paired demonstrations.",
+        "source_quality": "primary_or_official",
+        "demo_score": 4,
+        "evidence_strength": 4,
+        "project_relevance": "Direct baseline for mapping human demonstration video into embodiment-aligned action tokens and testing domain-randomized transfer.",
+        "visual_quality_score": 4,
+        "visual_quality_decision": "strong",
+        "deep_dive_path": "paper_reads/D_vla_world_action_models/sala-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 5,
+        "project_relevance_score": 5,
+        "requires_visual_review": true,
+        "requires_temporal_demo": true,
+        "task_ids": [
+          "d-human-video-latent-action-transfer"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "branch": "D",
+      "deep_dive_path": "paper_reads/D_vla_world_action_models/scalevla-2026.md",
+      "paper": {
+        "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
+        "year": 2026,
+        "venue": "arXiv",
+        "url": "https://arxiv.org/abs/2611.21607",
+        "data": "LIBERO Goal/Long and LIBERO-PRO, RoboCasa, DexJoCo charger insertion, with controlled 2B/8B/32B/552B comparisons.",
+        "method": "Frozen DeepSeek-V4.1-Flash 552B MoE visual-language features condition a trainable flow-matching action DiT through cache-first training and vLLM serving.",
+        "task": "Measure how VLM backbone scale affects robot-policy sample efficiency, generalization, precision and latency.",
+        "novelty": "First controlled frontier-scale VLA backbone study up to 552B with a released end-to-end training and closed-loop evaluation stack.",
+        "source_quality": "primary_or_official",
+        "demo_score": 4,
+        "evidence_strength": 4,
+        "project_relevance": "Reusable scale/latency/data-efficiency baseline plus closed-loop evaluation code for deciding whether stronger representations justify deployment cost.",
+        "visual_quality_score": 4,
+        "visual_quality_decision": "strong",
+        "deep_dive_path": "paper_reads/D_vla_world_action_models/scalevla-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 4,
+        "project_relevance_score": 5,
+        "requires_visual_review": true,
+        "requires_temporal_demo": true,
+        "task_ids": [
+          "d-vla-backbone-scale-efficiency"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "branch": "E",
+      "deep_dive_path": "paper_reads/E_evaluation_data_infrastructure/harp-bench-2026.md",
+      "paper": {
+        "title": "HARP-Bench: Benchmarking Robot Manipulation Around Active Humans",
+        "year": 2026,
+        "venue": "CoRL 2026",
+        "url": "https://arxiv.org/abs/2611.11123",
+        "data": "49 canonical Genesis manipulation tasks, 37 paper-evaluation task-condition instances, four active-human conditions and six robot embodiments.",
+        "method": "Animated human avatars alter implicit goals, object availability, timing and safe motion; executable task variants and eval manifests isolate cueing, contribution, interruption and co-presence.",
+        "task": "Evaluate robot manipulation policies while humans actively share and change the workspace.",
+        "novelty": "Treats human activity as causal task state rather than passive visual background, with released executable conditions and compatibility aliases.",
+        "source_quality": "primary_or_official",
+        "demo_score": 4,
+        "evidence_strength": 4,
+        "project_relevance": "Direct evaluator for generated interactive scenes where another agent changes goals, constraints, timing and collision/safety conditions.",
+        "visual_quality_score": 4,
+        "visual_quality_decision": "strong",
+        "deep_dive_path": "paper_reads/E_evaluation_data_infrastructure/harp-bench-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 5,
+        "project_relevance_score": 5,
+        "requires_visual_review": true,
+        "requires_temporal_demo": true,
+        "task_ids": [
+          "e-active-human-shared-workspace-manipulation"
+        ]
+      }
+    }
+  ],
+  "registry_updates": [],
+  "registry_noops": [],
+  "lifecycle_changes": [
+    {
+      "task_id": "d-human-video-latent-action-transfer",
+      "paper_url": "https://arxiv.org/abs/2611.17110",
+      "action": "promote",
+      "reason": "New narrow task current; no predecessor was superseded because maintained protocols are complementary."
+    },
+    {
+      "task_id": "d-vla-backbone-scale-efficiency",
+      "paper_url": "https://arxiv.org/abs/2611.21607",
+      "action": "promote",
+      "reason": "New narrow task current; no predecessor was superseded because maintained protocols are complementary."
+    },
+    {
+      "task_id": "e-active-human-shared-workspace-manipulation",
+      "paper_url": "https://arxiv.org/abs/2611.11123",
+      "action": "promote",
+      "reason": "New narrow task current; no predecessor was superseded because maintained protocols are complementary."
+    }
+  ]
+}

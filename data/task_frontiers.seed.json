@@ -1,6 +1,6 @@
 {
   "lifecycle_schema_version": 1,
-  "updated": "2026-11-02",
+  "updated": "2026-11-22",
   "tasks": [
     {
       "task_id": "a-executable-articulated-scene-programs",
@@ -2149,22 +2149,169 @@
       "task_id": "e-open-world-household-robot-autonomy",
       "title": "Open-world household robot autonomy",
       "branch": "E",
-      "scope": {"input":"Household observations, robot state and high-level user needs.","output":"Discovered, planned and physically executed household assistance with recovery.","setting":"Interactive simulated homes with context changes and disturbances.","protocol":"Keep task family, saved configuration, observation/action interface, process score, attempt budget and runtime fixed; author-reported results are not independent reproduction."},
-      "members": [{"paper_url":"https://arxiv.org/abs/2610.34649","role":"current","reason":"First maintained benchmark to release one runtime spanning discovery, contextual choice, manipulation, recovery, robustness and open-ended household needs.","reviewed_on":"2026-11-02","evidence":[{"source_url":"https://github.com/AetherLabsAI/RobotAgentBench","locator":"README benchmark at a glance; evaluation interface; assets","claim":"Official repository releases the evaluator, assets and six autonomy dimensions.","source_quality":"official","status":"verified"}]}]
+      "scope": {
+        "input": "Household observations, robot state and high-level user needs.",
+        "output": "Discovered, planned and physically executed household assistance with recovery.",
+        "setting": "Interactive simulated homes with context changes and disturbances.",
+        "protocol": "Keep task family, saved configuration, observation/action interface, process score, attempt budget and runtime fixed; author-reported results are not independent reproduction."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2610.34649",
+          "role": "current",
+          "reason": "First maintained benchmark to release one runtime spanning discovery, contextual choice, manipulation, recovery, robustness and open-ended household needs.",
+          "reviewed_on": "2026-11-02",
+          "evidence": [
+            {
+              "source_url": "https://github.com/AetherLabsAI/RobotAgentBench",
+              "locator": "README benchmark at a glance; evaluation interface; assets",
+              "claim": "Official repository releases the evaluator, assets and six autonomy dimensions.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
     },
     {
       "task_id": "e-embodied-act-to-know-science",
       "title": "Embodied act-to-know scientific experimentation",
       "branch": "E",
-      "scope": {"input":"A scientific objective and camera observations of an apparatus with resampled hidden parameters.","output":"Physical interventions, measurements and a grounded conclusion.","setting":"Physics-based simulated laboratories across multiple disciplines.","protocol":"Preserve experiment, hidden-parameter distribution, tool condition, manipulation skills and scoring of readings/physical state; simulation does not establish real-lab transfer."},
-      "members": [{"paper_url":"https://arxiv.org/abs/2610.35385","role":"current","reason":"First maintained executable benchmark in which physical intervention and instrument reading are necessary to acquire the answer.","reviewed_on":"2026-11-02","evidence":[{"source_url":"https://github.com/HexaFuture/EmbodiedLab","locator":"README benchmark scope and code release","claim":"Official repository releases 30 act-to-know experiments and evaluation code.","source_quality":"official","status":"verified"}]}]
+      "scope": {
+        "input": "A scientific objective and camera observations of an apparatus with resampled hidden parameters.",
+        "output": "Physical interventions, measurements and a grounded conclusion.",
+        "setting": "Physics-based simulated laboratories across multiple disciplines.",
+        "protocol": "Preserve experiment, hidden-parameter distribution, tool condition, manipulation skills and scoring of readings/physical state; simulation does not establish real-lab transfer."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2610.35385",
+          "role": "current",
+          "reason": "First maintained executable benchmark in which physical intervention and instrument reading are necessary to acquire the answer.",
+          "reviewed_on": "2026-11-02",
+          "evidence": [
+            {
+              "source_url": "https://github.com/HexaFuture/EmbodiedLab",
+              "locator": "README benchmark scope and code release",
+              "claim": "Official repository releases 30 act-to-know experiments and evaluation code.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
     },
     {
       "task_id": "e-long-horizon-physical-strategic-reasoning",
       "title": "Long-horizon physical and strategic robot reasoning",
       "branch": "E",
-      "scope": {"input":"Goals plus declared visual, proprioceptive and tool access.","output":"Long-horizon robot actions satisfying task goals and intermediate rules.","setting":"Manipulation, spatial puzzles and multi-stage household environments.","protocol":"Preserve suite, split, observation level, tool access, resource budget, repeated trials and independent goal/rule/physical-validity checks."},
-      "members": [{"paper_url":"https://arxiv.org/abs/2610.27039","role":"current","reason":"First maintained release combining 410 long-horizon environments with independent goal, rule and physical-validity checks.","reviewed_on":"2026-11-02","evidence":[{"source_url":"https://winniechen2002.github.io/Agent-bench-website/","locator":"Playground, EP-100, protocol and demo provenance sections","claim":"Official project releases the task catalog, protocol, code and evidence provenance.","source_quality":"official","status":"verified"}]}]
+      "scope": {
+        "input": "Goals plus declared visual, proprioceptive and tool access.",
+        "output": "Long-horizon robot actions satisfying task goals and intermediate rules.",
+        "setting": "Manipulation, spatial puzzles and multi-stage household environments.",
+        "protocol": "Preserve suite, split, observation level, tool access, resource budget, repeated trials and independent goal/rule/physical-validity checks."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2610.27039",
+          "role": "current",
+          "reason": "First maintained release combining 410 long-horizon environments with independent goal, rule and physical-validity checks.",
+          "reviewed_on": "2026-11-02",
+          "evidence": [
+            {
+              "source_url": "https://winniechen2002.github.io/Agent-bench-website/",
+              "locator": "Playground, EP-100, protocol and demo provenance sections",
+              "claim": "Official project releases the task catalog, protocol, code and evidence provenance.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "d-human-video-latent-action-transfer",
+      "title": "Unpaired human-video latent-action transfer",
+      "branch": "D",
+      "scope": {
+        "input": "Unpaired human and target-robot videos plus language descriptions.",
+        "output": "A target-robot policy supervised by aligned latent actions.",
+        "setting": "Cross-embodiment simulation and real humanoid manipulation.",
+        "protocol": "Preserve human/robot data budgets, target embodiment, task split, trials and domain randomization."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2611.17110",
+          "role": "current",
+          "reason": "First maintained policy-v2 entry for this narrow capability/protocol; complementary older tasks remain intact.",
+          "reviewed_on": "2026-11-22",
+          "evidence": [
+            {
+              "source_url": "https://sala-vla.github.io/",
+              "locator": "official project/repository method, evaluation and release sections",
+              "claim": "Official page reports 50-task simulation, four real tasks with 20 trials each, scaling controls, ablations and downloadable demonstrations.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "d-vla-backbone-scale-efficiency",
+      "title": "VLA backbone-scale efficiency",
+      "branch": "D",
+      "scope": {
+        "input": "Matched demonstrations with alternative VLM backbone scales.",
+        "output": "Continuous robot actions plus latency and resource measurements.",
+        "setting": "Simulation and precision real-robot manipulation.",
+        "protocol": "Hold action head, training setup, tasks and demo budget fixed; report hardware and latency with success."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2611.21607",
+          "role": "current",
+          "reason": "First maintained policy-v2 entry for this narrow capability/protocol; complementary older tasks remain intact.",
+          "reviewed_on": "2026-11-22",
+          "evidence": [
+            {
+              "source_url": "https://github.com/GalaxyGeneralRobotics/ScaleVLA",
+              "locator": "official project/repository method, evaluation and release sections",
+              "claim": "Official code covers data, feature extraction, training, serving and three benchmark families; project page reports matched scaling and real insertion trials.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "e-active-human-shared-workspace-manipulation",
+      "title": "Manipulation around active humans",
+      "branch": "E",
+      "scope": {
+        "input": "Robot observations/instructions with an animated active human.",
+        "output": "Safe task completion under cueing, contribution, interruption and co-presence.",
+        "setting": "Shared-workspace Genesis manipulation across six embodiments.",
+        "protocol": "Preserve task-condition instance, embodiment, human motion, action budget and executable success/safety checks."
+      },
+      "members": [
+        {
+          "paper_url": "https://arxiv.org/abs/2611.11123",
+          "role": "current",
+          "reason": "First maintained policy-v2 entry for this narrow capability/protocol; complementary older tasks remain intact.",
+          "reviewed_on": "2026-11-22",
+          "evidence": [
+            {
+              "source_url": "https://github.com/UMass-Embodied-AGI/harp",
+              "locator": "official project/repository method, evaluation and release sections",
+              "claim": "Official repository releases environments, baselines, eval sets, tests and pinned Genesis runtime.",
+              "source_quality": "official",
+              "status": "verified"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

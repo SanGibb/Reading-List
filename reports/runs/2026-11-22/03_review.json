@@ -1,0 +1,151 @@
+{
+  "run_id": "2026-11-22",
+  "visual_cards": [
+    {
+      "candidate_id": "CAND-0001",
+      "visual_materials": [
+        "https://sala-vla.github.io/"
+      ],
+      "inspected_modalities": [
+        "video",
+        "interactive_project_page"
+      ],
+      "inspection_evidence": [
+        {
+          "url": "https://sala-vla.github.io/",
+          "modality": "video",
+          "locator": "official task selectors and representative rollout clips on project page",
+          "observation": "Four real-time/4x task selectors cover gear assembly, bimanual pouring, flower insertion and spoon scooping; sampled official gear execution shows coordinated approach, grasp/alignment and insertion.",
+          "limitations": "Author-selected official media; no independent execution and not every benchmark episode was watched."
+        }
+      ],
+      "visual_quality_score": 4,
+      "visual_quality_decision": "strong",
+      "not_applicable_reason": "",
+      "visual_notes": "Temporal evidence is sufficient for the acceptance-relevant motion/task claim.",
+      "failure_modes": [
+        "Selected clips do not establish long-tail reliability."
+      ],
+      "needs_human_decision": false,
+      "undecided_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "visual_materials": [
+        "https://galaxygeneralrobotics.github.io/scalevla/"
+      ],
+      "inspected_modalities": [
+        "video",
+        "interactive_project_page"
+      ],
+      "inspection_evidence": [
+        {
+          "url": "https://galaxygeneralrobotics.github.io/scalevla/",
+          "modality": "video",
+          "locator": "official task selectors and representative rollout clips on project page",
+          "observation": "Official multi-view charger-insertion trial selectors expose in-domain/OOD successes and failures; head and wrist views make contact alignment and completion/failure visible.",
+          "limitations": "Author-selected official media; no independent execution and not every benchmark episode was watched."
+        }
+      ],
+      "visual_quality_score": 4,
+      "visual_quality_decision": "strong",
+      "not_applicable_reason": "",
+      "visual_notes": "Temporal evidence is sufficient for the acceptance-relevant motion/task claim.",
+      "failure_modes": [
+        "Selected clips do not establish long-tail reliability."
+      ],
+      "needs_human_decision": false,
+      "undecided_reason": ""
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "visual_materials": [
+        "https://harp-bench.vercel.app/"
+      ],
+      "inspected_modalities": [
+        "video",
+        "interactive_project_page"
+      ],
+      "inspection_evidence": [
+        {
+          "url": "https://harp-bench.vercel.app/",
+          "modality": "video",
+          "locator": "official task selectors and representative rollout clips on project page",
+          "observation": "Official benchmark media and released animated task environments show human cueing, object contribution, interruption and co-presence changing the robot task and collision envelope.",
+          "limitations": "Author-selected official media; no independent execution and not every benchmark episode was watched."
+        }
+      ],
+      "visual_quality_score": 4,
+      "visual_quality_decision": "strong",
+      "not_applicable_reason": "",
+      "visual_notes": "Temporal evidence is sufficient for the acceptance-relevant motion/task claim.",
+      "failure_modes": [
+        "Selected clips do not establish long-tail reliability."
+      ],
+      "needs_human_decision": false,
+      "undecided_reason": ""
+    }
+  ],
+  "quality_review": [
+    {
+      "candidate_id": "CAND-0001",
+      "review_decision": "pass",
+      "impact_score": 5,
+      "project_relevance_score": 5,
+      "evidence_strength": 4,
+      "selection_basis": "substantial_improvement",
+      "acceptance_rationale": "Grounds robot latent actions in control while using language to align action neighborhoods across embodiments without paired demonstrations. Official page reports 50-task simulation, four real tasks with 20 trials each, scaling controls, ablations and downloadable demonstrations.",
+      "comparison_to_registry": {
+        "closest_paper": "OpenWAM",
+        "material_difference": "Language-aligned control-grounded latent actions transfer unpaired human video without pixel prediction and include controlled cross-embodiment scaling.",
+        "why_new_entry": "Adds a distinct latent-action supervision interface rather than another video-prediction WAM."
+      },
+      "issues": [
+        "Code is marked coming soon; current reproducibility is paper/project evidence and downloadable media rather than a runnable release."
+      ],
+      "required_fixes": [],
+      "accepted_for_registry": true
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "review_decision": "pass",
+      "impact_score": 4,
+      "project_relevance_score": 5,
+      "evidence_strength": 4,
+      "selection_basis": "decisive_evaluation",
+      "acceptance_rationale": "First controlled frontier-scale VLA backbone study up to 552B with a released end-to-end training and closed-loop evaluation stack. Official code covers data, feature extraction, training, serving and three benchmark families; project page reports matched scaling and real insertion trials.",
+      "comparison_to_registry": {
+        "closest_paper": "What Matters for World Modeling in Vision-Language-Action Models?",
+        "material_difference": "Controls backbone scale up to 552B and releases cache/serving/evaluation code while holding the action-learning setup fixed.",
+        "why_new_entry": "Adds a direct representation-scale and systems-cost study, not another world-representation design comparison."
+      },
+      "issues": [
+        "Deployment requires four >=141GB GPUs and the real insertion study has only 10 in-domain and 15 OOD trials."
+      ],
+      "required_fixes": [],
+      "accepted_for_registry": true
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "review_decision": "pass",
+      "impact_score": 5,
+      "project_relevance_score": 5,
+      "evidence_strength": 4,
+      "selection_basis": "reusable_infrastructure",
+      "acceptance_rationale": "Treats human activity as causal task state rather than passive visual background, with released executable conditions and compatibility aliases. Official repository releases environments, baselines, eval sets, tests and pinned Genesis runtime.",
+      "comparison_to_registry": {
+        "closest_paper": "BiGym 2.0",
+        "material_difference": "Makes an active human a causal source of goal, availability, timing and safety variation instead of evaluating fixed robot-only tasks.",
+        "why_new_entry": "Adds a distinct human-robot shared-workspace protocol and released task-condition suite."
+      },
+      "issues": [
+        "Simulation avatars do not establish real-human safety transfer; release has no tagged GitHub release."
+      ],
+      "required_fixes": [],
+      "accepted_for_registry": true
+    }
+  ],
+  "run_level_issues": [
+    "No independent reproduction was performed; all scientific results remain author-reported."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "run_id": "2026-11-22",
+  "paper_cards": [
+    {
+      "candidate_id": "CAND-0001",
+      "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.17110",
+      "paper_ids": {
+        "arxiv": "2611.17110",
+        "project": "https://sala-vla.github.io/"
+      },
+      "primary_branch": "D",
+      "secondary_branches": [
+        "E"
+      ],
+      "data": "RoboTwin 2.0: 27,000 action-free ARX-X5 trajectories and 2,500 Aloha-AgileX trajectories; real world: 2,678 equivalent human-video hours and 888 robot hours.",
+      "method": "SoftVQ latent-action tokenizer aligns unpaired human and robot clips through language-derived soft neighborhoods, then trains a pi0-style action expert with latent-action and flow-matching supervision.",
+      "source_quality": "primary_or_official",
+      "task": "Transfer action semantics from unpaired human video into bimanual and 63-DoF humanoid control.",
+      "novelty": "Grounds robot latent actions in control while using language to align action neighborhoods across embodiments without paired demonstrations.",
+      "evidence": "Official page reports 50-task simulation, four real tasks with 20 trials each, scaling controls, ablations and downloadable demonstrations.",
+      "requires_visual_review": true,
+      "requires_temporal_demo": true,
+      "claim_checks": [
+        {
+          "claim": "Human-video post-training raises four-task real-world average success from 53.75% to 72.5%.",
+          "source": "https://sala-vla.github.io/",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official project page, scaling section."
+        }
+      ],
+      "limitations": "Code is marked coming soon; current reproducibility is paper/project evidence and downloadable media rather than a runnable release.",
+      "project_relevance": "Direct baseline for mapping human demonstration video into embodiment-aligned action tokens and testing domain-randomized transfer."
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.21607",
+      "paper_ids": {
+        "arxiv": "2611.21607",
+        "project": "https://galaxygeneralrobotics.github.io/scalevla/",
+        "github": "https://github.com/GalaxyGeneralRobotics/ScaleVLA"
+      },
+      "primary_branch": "D",
+      "secondary_branches": [
+        "E"
+      ],
+      "data": "LIBERO Goal/Long and LIBERO-PRO, RoboCasa, DexJoCo charger insertion, with controlled 2B/8B/32B/552B comparisons.",
+      "method": "Frozen DeepSeek-V4.1-Flash 552B MoE visual-language features condition a trainable flow-matching action DiT through cache-first training and vLLM serving.",
+      "source_quality": "primary_or_official",
+      "task": "Measure how VLM backbone scale affects robot-policy sample efficiency, generalization, precision and latency.",
+      "novelty": "First controlled frontier-scale VLA backbone study up to 552B with a released end-to-end training and closed-loop evaluation stack.",
+      "evidence": "Official code covers data, feature extraction, training, serving and three benchmark families; project page reports matched scaling and real insertion trials.",
+      "requires_visual_review": true,
+      "requires_temporal_demo": true,
+      "claim_checks": [
+        {
+          "claim": "10 demonstrations at 552B reach 87.8% on LIBERO-Goal versus 85.6% for 2B with 50 demonstrations.",
+          "source": "https://galaxygeneralrobotics.github.io/scalevla/",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official project table."
+        }
+      ],
+      "limitations": "Deployment requires four >=141GB GPUs and the real insertion study has only 10 in-domain and 15 OOD trials.",
+      "project_relevance": "Reusable scale/latency/data-efficiency baseline plus closed-loop evaluation code for deciding whether stronger representations justify deployment cost."
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "title": "HARP-Bench: Benchmarking Robot Manipulation Around Active Humans",
+      "year": 2026,
+      "venue": "CoRL 2026",
+      "url": "https://arxiv.org/abs/2611.11123",
+      "paper_ids": {
+        "arxiv": "2611.11123",
+        "project": "https://harp-bench.vercel.app/",
+        "github": "https://github.com/UMass-Embodied-AGI/harp"
+      },
+      "primary_branch": "E",
+      "secondary_branches": [
+        "D"
+      ],
+      "data": "49 canonical Genesis manipulation tasks, 37 paper-evaluation task-condition instances, four active-human conditions and six robot embodiments.",
+      "method": "Animated human avatars alter implicit goals, object availability, timing and safe motion; executable task variants and eval manifests isolate cueing, contribution, interruption and co-presence.",
+      "source_quality": "primary_or_official",
+      "task": "Evaluate robot manipulation policies while humans actively share and change the workspace.",
+      "novelty": "Treats human activity as causal task state rather than passive visual background, with released executable conditions and compatibility aliases.",
+      "evidence": "Official repository releases environments, baselines, eval sets, tests and pinned Genesis runtime.",
+      "requires_visual_review": true,
+      "requires_temporal_demo": true,
+      "claim_checks": [
+        {
+          "claim": "The release ships 49 canonical tasks and a 37-task paper evaluation set across six embodiments.",
+          "source": "https://github.com/UMass-Embodied-AGI/harp",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official README and eval-set manifest."
+        }
+      ],
+      "limitations": "Simulation avatars do not establish real-human safety transfer; release has no tagged GitHub release.",
+      "project_relevance": "Direct evaluator for generated interactive scenes where another agent changes goals, constraints, timing and collision/safety conditions."
+    }
+  ],
+  "demo_cards": [
+    {
+      "candidate_id": "CAND-0001",
+      "project_url": "https://sala-vla.github.io/",
+      "code_url": "",
+      "demo_url": "https://sala-vla.github.io/",
+      "checkpoint_url": "",
+      "leaderboard_url": "",
+      "demo_score": 4,
+      "demo_notes": "Official temporal media and task coverage inspected on the project surface; observations are author-provided, not independent execution.",
+      "verification_status": "verified"
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "project_url": "https://galaxygeneralrobotics.github.io/scalevla/",
+      "code_url": "https://github.com/GalaxyGeneralRobotics/ScaleVLA",
+      "demo_url": "https://galaxygeneralrobotics.github.io/scalevla/",
+      "checkpoint_url": "",
+      "leaderboard_url": "",
+      "demo_score": 4,
+      "demo_notes": "Official temporal media and task coverage inspected on the project surface; observations are author-provided, not independent execution.",
+      "verification_status": "verified"
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "project_url": "https://harp-bench.vercel.app/",
+      "code_url": "https://github.com/UMass-Embodied-AGI/harp",
+      "demo_url": "https://harp-bench.vercel.app/",
+      "checkpoint_url": "",
+      "leaderboard_url": "",
+      "demo_score": 4,
+      "demo_notes": "Official temporal media and task coverage inspected on the project surface; observations are author-provided, not independent execution.",
+      "verification_status": "verified"
+    }
+  ]
+}
