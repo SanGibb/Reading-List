@@ -1,0 +1,57 @@
+{
+  "run_id": "2026-11-30",
+  "branch_assignments": [
+    {
+      "candidate_id": "CAND-0003",
+      "primary_branch": "E",
+      "secondary_branches": [
+        "D"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "Reusable evaluation infrastructure is the primary contribution."
+    }
+  ],
+  "taxonomy_change_proposals": [],
+  "registry_additions": [
+    {
+      "candidate_id": "CAND-0003",
+      "branch": "E",
+      "deep_dive_path": "paper_reads/E_evaluation_data_infrastructure/sealedloop-2026.md",
+      "paper": {
+        "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+        "year": 2026,
+        "venue": "arXiv",
+        "url": "https://arxiv.org/abs/2611.33794",
+        "data": "174 generations (114 manipulation and 60 driving) with paired in-loop and sealed-judge scores, plus paired full-scale vehicle drives.",
+        "method": "A sealed evaluator outside the improvement loop applies an anytime-valid betting confidence sequence to paired candidate/current scores; only a statistically confirmed gain is kept.",
+        "task": "Decide whether a self-improved embodied policy should be kept or rolled back without reusing the improver's own evidence.",
+        "novelty": "Separates judge error from transfer gap and makes independent sequential evidence a released policy-promotion gate.",
+        "source_quality": "primary_or_official",
+        "demo_score": 4,
+        "evidence_strength": 4,
+        "project_relevance": "Direct promotion/rollback validator for iterative VLA, WAM and embodied-agent improvement campaigns, preventing in-loop judge overfitting.",
+        "visual_quality_score": 0,
+        "visual_quality_decision": "not_applicable",
+        "deep_dive_path": "paper_reads/E_evaluation_data_infrastructure/sealedloop-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 5,
+        "project_relevance_score": 5,
+        "requires_visual_review": false,
+        "requires_temporal_demo": false,
+        "task_ids": [
+          "e-independent-policy-improvement-gating"
+        ]
+      }
+    }
+  ],
+  "registry_updates": [],
+  "registry_noops": [],
+  "lifecycle_changes": [
+    {
+      "task_id": "e-independent-policy-improvement-gating",
+      "paper_url": "https://arxiv.org/abs/2611.33794",
+      "action": "promote",
+      "reason": "New narrow current task; no existing paper is superseded because offline proxies and generated-video judges use different inputs and decisions."
+    }
+  ]
+}

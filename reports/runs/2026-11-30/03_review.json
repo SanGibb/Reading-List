@@ -1,0 +1,45 @@
+{
+  "run_id": "2026-11-30",
+  "visual_cards": [
+    {
+      "candidate_id": "CAND-0003",
+      "visual_materials": [
+        "https://www.huang-zilin.com/SealedLoop/"
+      ],
+      "inspected_modalities": [
+        "paper_figure",
+        "official_project_page"
+      ],
+      "inspection_evidence": [],
+      "visual_quality_score": 0,
+      "visual_quality_decision": "not_applicable",
+      "not_applicable_reason": "Acceptance concerns the released independent statistical promotion gate and paired records, not generated visual quality or a robot-execution capability claim.",
+      "visual_notes": "Official project page and field-video inventory were checked; media was not used to establish acceptance.",
+      "failure_modes": [],
+      "needs_human_decision": false,
+      "undecided_reason": ""
+    }
+  ],
+  "quality_review": [
+    {
+      "candidate_id": "CAND-0003",
+      "review_decision": "pass",
+      "impact_score": 5,
+      "project_relevance_score": 5,
+      "evidence_strength": 4,
+      "selection_basis": "decisive_evaluation",
+      "acceptance_rationale": "The released gate addresses circular evaluation in self-improving embodied policies with anytime-valid paired testing and reusable records across manipulation and driving.",
+      "comparison_to_registry": {
+        "closest_paper": "Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success",
+        "material_difference": "Sensorimotor Alignment screens fixed policies from representation geometry; SealedLoop independently decides whether an iterative policy update is safe to promote under hidden evidence and bounded false-promotion risk.",
+        "why_new_entry": "It provides a distinct operational keep/rollback interface for improvement loops rather than another offline success proxy."
+      },
+      "issues": [
+        "Remaining loop scripts are promised but not yet released; no independent reproduction."
+      ],
+      "required_fixes": [],
+      "accepted_for_registry": true
+    }
+  ],
+  "run_level_issues": []
+}

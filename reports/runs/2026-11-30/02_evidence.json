@@ -1,0 +1,60 @@
+{
+  "run_id": "2026-11-30",
+  "paper_cards": [
+    {
+      "candidate_id": "CAND-0003",
+      "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.33794",
+      "paper_ids": {
+        "arxiv": "2611.33794",
+        "project": "https://www.huang-zilin.com/SealedLoop/",
+        "github": "https://github.com/zilin-huang/SealedLoop"
+      },
+      "primary_branch": "E",
+      "secondary_branches": [
+        "D"
+      ],
+      "data": "174 generations (114 manipulation and 60 driving) with paired in-loop and sealed-judge scores, plus paired full-scale vehicle drives.",
+      "method": "A sealed evaluator outside the improvement loop applies an anytime-valid betting confidence sequence to paired candidate/current scores; only a statistically confirmed gain is kept.",
+      "source_quality": "primary_or_official",
+      "task": "Decide whether a self-improved embodied policy should be kept or rolled back without reusing the improver's own evidence.",
+      "novelty": "Separates judge error from transfer gap and makes independent sequential evidence a released policy-promotion gate.",
+      "evidence": "Official code implements the gate; released records reproduce 348 decisions; paper reports LIBERO, NAVSIM and full-scale vehicle evaluations.",
+      "requires_visual_review": false,
+      "requires_temporal_demo": false,
+      "claim_checks": [
+        {
+          "claim": "The official release includes the sequential gate and paired records for 174 generations, with scripts that recompute 348 decisions.",
+          "source": "https://github.com/zilin-huang/SealedLoop",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official README and repository inspected 2026-11-30."
+        },
+        {
+          "claim": "The sealed test accepted 11/12 known gains and none of 59 losses in the reported driving pairs.",
+          "source": "https://arxiv.org/abs/2611.33794",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Author-reported primary result."
+        }
+      ],
+      "limitations": "The public release does not yet include all manipulation/driving loop scripts; evidence is author-reported and not independently reproduced.",
+      "project_relevance": "Direct promotion/rollback validator for iterative VLA, WAM and embodied-agent improvement campaigns, preventing in-loop judge overfitting."
+    }
+  ],
+  "demo_cards": [
+    {
+      "candidate_id": "CAND-0003",
+      "project_url": "https://www.huang-zilin.com/SealedLoop/",
+      "code_url": "https://github.com/zilin-huang/SealedLoop",
+      "demo_url": "https://www.huang-zilin.com/SealedLoop/#video",
+      "checkpoint_url": "",
+      "leaderboard_url": "",
+      "demo_score": 4,
+      "demo_notes": "Official page exposes paired full-scale vehicle videos and released records; visual quality is not an acceptance criterion for the statistical gate.",
+      "verification_status": "verified"
+    }
+  ]
+}

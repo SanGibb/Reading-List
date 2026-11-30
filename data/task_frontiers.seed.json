@@ -1,6 +1,6 @@
 {
   "lifecycle_schema_version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "tasks": [
     {
       "task_id": "a-executable-articulated-scene-programs",
@@ -2312,6 +2312,30 @@
           ]
         }
       ]
+    },
+    {
+      "task_id": "e-independent-policy-improvement-gating",
+      "title": "Independent gating of embodied-policy improvements",
+      "branch": "E",
+      "scope": {
+        "input": "Paired current-policy and candidate-policy scores on evaluation evidence hidden from the improvement loop.",
+        "output": "Accept, reject or unresolved keep/rollback decision with bounded false-promotion risk.",
+        "setting": "Iterative VLA or end-to-end embodied-policy improvement across manipulation and driving.",
+        "protocol": "Preserve paired items, sealed evidence, score range, alpha, minimum sample size and evaluation budget."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2611.33794",
+        "role": "current",
+        "reason": "First maintained policy-v2 entry for independent sequential promotion decisions; offline proxies and rollout judges remain complementary tasks.",
+        "reviewed_on": "2026-11-30",
+        "evidence": [{
+          "source_url": "https://github.com/zilin-huang/SealedLoop",
+          "locator": "README, Keep or roll back and Evaluation records",
+          "claim": "The official release implements the sequential gate and provides paired records and scripts that recompute all 348 reported decisions.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
     }
   ]
 }
