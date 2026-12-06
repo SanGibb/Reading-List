@@ -1,0 +1,13 @@
+{
+  "run_id":"2026-12-06","acceptance_policy_version":2,"created_at":"2026-12-06T23:40:00+08:00","branches":["A","B","C","D","E"],"minimum_year":2024,
+  "search_windows":{"default_days":14,"high_priority_days":45},
+  "branch_queries":{
+    "A":["submitted 2026-11-22..2026-12-06 articulated assets joints URDF MJCF sim-ready physical properties collision stability","updated 2026-11-22..2026-12-06 articulated assets joints URDF MJCF sim-ready physical properties collision stability","release 2026-10-22..2026-12-06 articulated asset verifier dataset code demo"],
+    "B":["submitted 2026-11-22..2026-12-06 interactive world generation PCG persistent navigable worlds","updated 2026-11-22..2026-12-06 interactive world generation PCG persistent navigable worlds","release 2026-10-22..2026-12-06 interactive world benchmark code data demo"],
+    "C":["submitted 2026-11-22..2026-12-06 spatial intelligence 3D embodied metric multi-view reasoning","updated 2026-11-22..2026-12-06 spatial intelligence 3D embodied metric multi-view reasoning","release 2026-10-22..2026-12-06 spatial reasoning benchmark code dataset"],
+    "D":["submitted 2026-11-22..2026-12-06 VLA WAM world-action robot policy","updated 2026-11-22..2026-12-06 VLA WAM world-action robot policy","release 2026-10-22..2026-12-06 VLA WAM code checkpoint demo"],
+    "E":["submitted 2026-11-22..2026-12-06 embodied robot benchmark evaluation infrastructure","updated 2026-11-22..2026-12-06 embodied robot benchmark evaluation infrastructure","release 2026-10-22..2026-12-06 embodied benchmark evaluator data code"]},
+  "backfill":{"last_completed":"2026-11-22","due":false,"notes":"Monthly retrospective not due; one-hop project, code and predecessor links checked."},
+  "known_registry_path":"data/papers.seed.json","follow_sources_path":"data/follow_sources.seed.json","task_frontiers_path":"data/task_frontiers.seed.json",
+  "harness_paths":["harness/system_harness.md","harness/artifact_contracts.md","harness/acceptance_harness.md","harness/task_lifecycle.md"]
+}

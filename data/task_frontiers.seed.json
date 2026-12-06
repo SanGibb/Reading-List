@@ -1,6 +1,6 @@
 {
   "lifecycle_schema_version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "tasks": [
     {
       "task_id": "a-executable-articulated-scene-programs",
@@ -2332,6 +2332,78 @@
           "source_url": "https://github.com/zilin-huang/SealedLoop",
           "locator": "README, Keep or roll back and Evaluation records",
           "claim": "The official release implements the sequential gate and provides paired records and scripts that recompute all 348 reported decisions.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
+    },
+    {
+      "task_id": "a-behavior-verified-interactive-assets",
+      "title": "Behavior-verified interactive 3D assets",
+      "branch": "A",
+      "scope": {
+        "input": "A nominally simulation-ready rigid or articulated asset with geometry, joints and physical attributes.",
+        "output": "Behavior-test verdicts, localized failures, repaired simulation model and interaction profile.",
+        "setting": "MuJoCo or Newton verification before scene assembly, task generation or policy training.",
+        "protocol": "Preserve simulator/version, specification profile, force and time thresholds, source license, test suite and pass criteria; cross-simulator agreement is reported separately."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2612.04156",
+        "role": "current",
+        "reason": "First maintained release that couples explicit interaction behavior tests, failure-localized repair and a 100K-scale verified asset/profile dataset.",
+        "reviewed_on": "2026-12-06",
+        "evidence": [{
+          "source_url": "https://github.com/sjauhri/simsure",
+          "locator": "README verifier, refiner, dataset tools and Newton sections",
+          "claim": "Official MIT release implements behavior tests, targeted refinement and dataset export tooling.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
+    },
+    {
+      "task_id": "e-cross-model-physical-agency",
+      "title": "Cross-model physical agency evaluation",
+      "branch": "E",
+      "scope": {
+        "input": "Embodied systems using native VLM, VLA or WAM control interfaces on shared physical goals.",
+        "output": "Trajectory-derived progress, terminal success and a capability profile.",
+        "setting": "Simulated seek, rearrangement and adaptation tasks.",
+        "protocol": "Preserve task, assets, system interface, controller/tool access, trajectory evaluator, budget and seeds; heterogeneous controls limit causal model ranking."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2611.30989",
+        "role": "current",
+        "reason": "First maintained cross-family suite that measures continuous physical-goal progress and success across six agency dimensions.",
+        "reviewed_on": "2026-12-06",
+        "evidence": [{
+          "source_url": "https://github.com/xyangzhou/WorldLeague",
+          "locator": "README task overview, evaluation and license",
+          "claim": "Official MIT release provides the 60-task benchmark materials and trajectory evaluation code.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
+    },
+    {
+      "task_id": "e-fine-grained-robot-video-physics-evaluation",
+      "title": "Fine-grained robot-video physics evaluation",
+      "branch": "E",
+      "scope": {
+        "input": "Robot task instruction, initial image and generated world-model video.",
+        "output": "Reasons and binary scores for six physical dimensions plus instruction following.",
+        "setting": "World-model generation across varied robot arms, effectors, viewpoints, tasks and scenes.",
+        "protocol": "Preserve prompt, initial frame, video sampling, evaluator revision, dimension definitions and human holdout; learned scores do not replace independent physical execution."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2611.34130",
+        "role": "current",
+        "reason": "First maintained evaluator that decomposes generated robot-video physics into six repair-facing dimensions and releases the evaluation workflow.",
+        "reviewed_on": "2026-12-06",
+        "evidence": [{
+          "source_url": "https://github.com/chuziyuan139/WorldPhy",
+          "locator": "official repository evaluation workflow and Apache-2.0 license",
+          "claim": "Official release makes the robotics-specific fine-grained evaluation workflow reusable.",
           "source_quality": "official",
           "status": "verified"
         }]

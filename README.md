@@ -11,11 +11,15 @@
 | 从这里开始：精选与逐篇复审 | [paper_reads/library_review.md](paper_reads/library_review.md) |
 | 层级化精读库 | [paper_reads/README.md](paper_reads/README.md) |
 | 按任务阅读与更迭 | [paper_reads/task_frontiers.md](paper_reads/task_frontiers.md) |
-| 最新扩库摘要 | [reports/2026-11-30-expansion.md](reports/2026-11-30-expansion.md) |
+| 最新扩库摘要 | [reports/2026-12-06-expansion.md](reports/2026-12-06-expansion.md) |
 | 历史保留记录 | 168 篇；保留不表示全部继续满足新版准入 |
 | 待人工决定 | `undecided/` local-only，默认不上传 |
 
 每次 run 广泛发现候选，再精选具有实质增量的工作。run 目录只维护审计产物；最终论文精读统一沉淀到 `paper_reads/<branch>/<slug>.md`。新增可以为 0，不为周更凑数；满足全部门槛的候选仍应全部处理，不做固定 top-k 抽样。
+
+## 2026-12-06 周更
+
+本轮按 policy v2 收录 3 项互补工作：SimSure、WorldLeague 与 WorldPhy；总量 181，任务范围 59。WBench-Long 与 PlanSimArt 因验收关键时序证据或可复用发布尚不足留在观察名单；没有据不兼容协议强行归档旧工作。完整审计见 [reports/2026-12-06-expansion.md](reports/2026-12-06-expansion.md)。
 
 ## 2026-11-30 周更
 
