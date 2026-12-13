@@ -1,0 +1,102 @@
+{
+  "run_id": "2026-12-14",
+  "branch_assignments": [
+    {
+      "candidate_id": "CAND-0001",
+      "primary_branch": "A",
+      "secondary_branches": [
+        "E"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "Executable articulated-asset construction is primary."
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "primary_branch": "B",
+      "secondary_branches": [
+        "E"
+      ],
+      "taxonomy_confidence": 5,
+      "reason": "Interactive-world place permanence is primary."
+    }
+  ],
+  "taxonomy_change_proposals": [],
+  "registry_additions": [
+    {
+      "candidate_id": "CAND-0001",
+      "branch": "A",
+      "deep_dive_path": "paper_reads/A_executable_world_representation/robocodeverse-2026.md",
+      "paper": {
+        "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+        "year": 2026,
+        "venue": "arXiv",
+        "url": "https://arxiv.org/abs/2612.10470",
+        "data": "19,849 released programmatic articulated assets with source programs, plans, URDF/MJCF packages, evaluation records and verified flags, plus policy checkpoints.",
+        "method": "A planner and coding model write Blender geometry, URDF joints and physics; MuJoCo returns structured failure reports for iterative repair and an independent evaluator checks operability and structural plausibility.",
+        "task": "Generate, verify and use diverse articulated assets as executable programs for manipulation-policy training.",
+        "novelty": "Scales code-generated articulated objects through closed-loop simulation verification and connects asset scale to point-cloud-policy and VLA performance.",
+        "source_quality": "primary_or_official",
+        "demo_score": 5,
+        "evidence_strength": 5,
+        "project_relevance": "Direct generator, simulator gate, asset corpus and policy-data baseline for prompt-to-interactive furnished-building pipelines.",
+        "visual_quality_score": 4,
+        "visual_quality_decision": "strong",
+        "deep_dive_path": "paper_reads/A_executable_world_representation/robocodeverse-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 5,
+        "project_relevance_score": 5,
+        "requires_visual_review": true,
+        "requires_temporal_demo": true,
+        "task_ids": [
+          "a-programmatic-sim-verified-articulated-assets"
+        ]
+      }
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "branch": "B",
+      "deep_dive_path": "paper_reads/B_interactive_generation_pcg/nostos-2026.md",
+      "paper": {
+        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+        "year": 2026,
+        "venue": "arXiv",
+        "url": "https://arxiv.org/abs/2612.04759",
+        "data": "Released revisit benchmark with prompts, camera paths, seeds, generated videos and per-trial scores across game, CARLA and first-person settings, plus public training data.",
+        "method": "A lightweight reader retrieves past views by frustum overlap, reprojects them into the live camera and injects reliable static structure during high-noise denoising while Null-slotted attention preserves dynamic actors.",
+        "task": "Maintain static place identity when a user leaves and revisits a generated interactive video world.",
+        "novelty": "Defines and targets place permanence through view-aligned projective memory without modifying the frozen streaming world-model backbone.",
+        "source_quality": "primary_or_official",
+        "demo_score": 4,
+        "evidence_strength": 4,
+        "project_relevance": "Direct memory module and navigation-loop benchmark for room, facade and landmark consistency in generated interactive worlds.",
+        "visual_quality_score": 4,
+        "visual_quality_decision": "strong",
+        "deep_dive_path": "paper_reads/B_interactive_generation_pcg/nostos-2026.md",
+        "acceptance_policy_version": 2,
+        "impact_score": 4,
+        "project_relevance_score": 5,
+        "requires_visual_review": true,
+        "requires_temporal_demo": true,
+        "task_ids": [
+          "b-revisit-place-permanence"
+        ]
+      }
+    }
+  ],
+  "registry_updates": [],
+  "registry_noops": [],
+  "lifecycle_changes": [
+    {
+      "task_id": "a-programmatic-sim-verified-articulated-assets",
+      "paper_url": "https://arxiv.org/abs/2612.10470",
+      "action": "promote",
+      "reason": "New narrow current task; SimSure remains complementary post-hoc behavior verification."
+    },
+    {
+      "task_id": "b-revisit-place-permanence",
+      "paper_url": "https://arxiv.org/abs/2612.04759",
+      "action": "promote",
+      "reason": "New narrow current task; longer-context world-action models use different control and evaluation protocols."
+    }
+  ]
+}

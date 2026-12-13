@@ -1,0 +1,18 @@
+{
+  "run_id": "2026-12-14",
+  "status": "completed",
+  "created_artifacts": [
+    "00_run_plan.json",
+    "01_discovery.json",
+    "02_evidence.json",
+    "03_review.json",
+    "04_editor_report.md",
+    "05_registry_patch.json",
+    "run_manifest.json"
+  ],
+  "created_directories": [
+    "paper_reads/A_executable_world_representation",
+    "paper_reads/B_interactive_generation_pcg"
+  ],
+  "validation": "passed: REQUIRE_UNDECIDED_DOSSIERS=1 python3 scripts/validate_all.py; pre-existing missing-local-PDF warnings only"
+}

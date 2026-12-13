@@ -1,6 +1,6 @@
 {
   "lifecycle_schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "tasks": [
     {
       "task_id": "a-executable-articulated-scene-programs",
@@ -2380,6 +2380,54 @@
           "source_url": "https://github.com/xyangzhou/WorldLeague",
           "locator": "README task overview, evaluation and license",
           "claim": "Official MIT release provides the 60-task benchmark materials and trajectory evaluation code.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
+    },
+    {
+      "task_id": "a-programmatic-sim-verified-articulated-assets",
+      "title": "Programmatic simulation-verified articulated asset generation",
+      "branch": "A",
+      "scope": {
+        "input": "A short product description and generation/evaluation configuration.",
+        "output": "Editable Blender geometry, URDF/MJCF articulation and physics, verification records and policy-ready interaction labels.",
+        "setting": "Coding-model generation with MuJoCo feedback, independent operability/structure evaluation and downstream simulated manipulation.",
+        "protocol": "Preserve generator/planner/judge versions, rounds, simulator gates, asset pool, verified criterion, training steps, held-out tasks and licenses."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2612.10470",
+        "role": "current",
+        "reason": "First maintained release coupling editable articulated-asset programs, simulator-guided repair, independent verification and downstream policy-scaling evidence.",
+        "reviewed_on": "2026-12-14",
+        "evidence": [{
+          "source_url": "https://github.com/Adonis-galaxy/RoboCodeVerse",
+          "locator": "README releases, repository layout, one-asset pipeline and licenses",
+          "claim": "Official Apache-2.0 code, CC-BY-4.0 asset records and policy checkpoints make the construction and evaluation workflow reusable.",
+          "source_quality": "official",
+          "status": "verified"
+        }]
+      }]
+    },
+    {
+      "task_id": "b-revisit-place-permanence",
+      "title": "Place permanence in revisitable generated worlds",
+      "branch": "B",
+      "scope": {
+        "input": "Text or reference image, streaming camera commands and previously generated views.",
+        "output": "Interactive video segments whose static places remain recognizable after camera departure and return while dynamic actors continue moving.",
+        "setting": "Third-person game worlds, CARLA loops and first-person generated exploration.",
+        "protocol": "Preserve prompt/image, seed, camera path, return pose, model/reader revision and background-mask metrics; quantify latency and dynamic-foreground artifacts separately."
+      },
+      "members": [{
+        "paper_url": "https://arxiv.org/abs/2612.04759",
+        "role": "current",
+        "reason": "First maintained release with an explicit revisit benchmark, view-aligned memory weights, generated trials and a playable interactive build.",
+        "reviewed_on": "2026-12-14",
+        "evidence": [{
+          "source_url": "https://github.com/BinCVER/nostos",
+          "locator": "README releases, results and full leave-explore-return video",
+          "claim": "Official weights, benchmark/data and playable build operationalize place-permanence testing.",
           "source_quality": "official",
           "status": "verified"
         }]

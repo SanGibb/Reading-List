@@ -1,0 +1,580 @@
+{
+  "run_id": "2026-12-14",
+  "followed_sources_checked": [
+    {
+      "source_id": "stanford-svl-behavior",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://svl.stanford.edu/publications/"
+      ],
+      "evidence_url": "https://svl.stanford.edu/publications/",
+      "notes": "Official publications returned HTTP 200; no additional qualifying release."
+    },
+    {
+      "source_id": "princeton-pvl-infinigen",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://pvl.cs.princeton.edu/",
+        "https://infinigen.org/"
+      ],
+      "evidence_url": "https://pvl.cs.princeton.edu/",
+      "notes": "Official lab and Infinigen surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "ai2-embodied-prior",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://allenai.org/embodied-ai",
+        "https://procthor.allenai.org/"
+      ],
+      "evidence_url": "https://allenai.org/embodied-ai",
+      "notes": "Official surfaces checked; AllenAI redirects to current robotics surface."
+    },
+    {
+      "source_id": "nvidia-cosmos-isaac",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://research.nvidia.com/labs/cosmos-lab/",
+        "https://research.nvidia.com/labs/dir/sage/"
+      ],
+      "evidence_url": "https://research.nvidia.com/labs/cosmos-lab/",
+      "notes": "Official Cosmos and SAGE surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "stanford-realab-shuran",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://real.stanford.edu/lab.html",
+        "https://shurans.github.io/"
+      ],
+      "evidence_url": "https://real.stanford.edu/lab.html",
+      "notes": "Official lab and PI surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "stanford-iris-openvla",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://irislab.stanford.edu/",
+        "https://openvla.github.io/"
+      ],
+      "evidence_url": "https://irislab.stanford.edu/",
+      "notes": "Official IRIS and OpenVLA surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "berkeley-rail-levine",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://rail.eecs.berkeley.edu/"
+      ],
+      "evidence_url": "https://rail.eecs.berkeley.edu/",
+      "notes": "Configured surface returned HTTP 200; no current qualifying release was observed."
+    },
+    {
+      "source_id": "physical-intelligence",
+      "status": "unreachable",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://www.pi.website/"
+      ],
+      "evidence_url": "https://www.pi.website/",
+      "notes": "Official surface returned HTTP 429; broad primary-source queries used instead.",
+      "retry_trigger": "Retry the official surface next run and use primary paper/repository searches meanwhile."
+    },
+    {
+      "source_id": "google-deepmind-robotics",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://deepmind.google/models/gemini-robotics/gemini-robotics/",
+        "https://github.com/google-deepmind/open_x_embodiment"
+      ],
+      "evidence_url": "https://deepmind.google/models/gemini-robotics/gemini-robotics/",
+      "notes": "Official model surface redirected to current VLA page and repository returned HTTP 200."
+    },
+    {
+      "source_id": "ut-austin-rpl-yuke",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://rpl.cs.utexas.edu/people/",
+        "https://robocasa.ai/"
+      ],
+      "evidence_url": "https://rpl.cs.utexas.edu/people/",
+      "notes": "Official RPL and RoboCasa surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "meta-fair-embodied",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://ai.meta.com/blog/fair-robotics-open-source/",
+        "https://dhruvbatra.com/"
+      ],
+      "evidence_url": "https://ai.meta.com/blog/fair-robotics-open-source/",
+      "notes": "Official FAIR and PI surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "huggingface-lerobot",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://github.com/huggingface/lerobot",
+        "https://huggingface.co/docs/lerobot"
+      ],
+      "evidence_url": "https://github.com/huggingface/lerobot",
+      "notes": "Official repository and documentation returned HTTP 200."
+    },
+    {
+      "source_id": "toyota-research-institute-lbm",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://global.toyota/en/mobility/frontier-research/42394425.html"
+      ],
+      "evidence_url": "https://global.toyota/en/mobility/frontier-research/42394425.html",
+      "notes": "Official frontier-research page returned HTTP 200; configured Tedrake profile returned 404."
+    },
+    {
+      "source_id": "mit-csail-drake-scene-generation",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://scenesmith.github.io/",
+        "https://drake.mit.edu/"
+      ],
+      "evidence_url": "https://scenesmith.github.io/",
+      "notes": "Official SceneSmith and Drake surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "world-model-benchmarks",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://haoyi-duan.github.io/WorldScore/",
+        "https://world-arena.ai/",
+        "https://world-in-world.github.io/",
+        "https://ctrl-world.github.io/"
+      ],
+      "evidence_url": "https://haoyi-duan.github.io/WorldScore/",
+      "notes": "All configured official benchmark surfaces returned HTTP 200."
+    },
+    {
+      "source_id": "vla-leaderboard",
+      "status": "checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://vlaleaderboard.com/"
+      ],
+      "evidence_url": "https://vlaleaderboard.com/",
+      "notes": "Leaderboard returned HTTP 200 and was used only as a discovery signal."
+    },
+    {
+      "source_id": "cmu-genesis-robogen",
+      "status": "spot_checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://github.com/Genesis-Embodied-AI/RoboGen"
+      ],
+      "evidence_url": "https://github.com/Genesis-Embodied-AI/RoboGen",
+      "notes": "Watch repository spot-checked."
+    },
+    {
+      "source_id": "tsinghua-air-vla",
+      "status": "spot_checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://air.tsinghua.edu.cn/info/1007/2467.htm"
+      ],
+      "evidence_url": "https://air.tsinghua.edu.cn/info/1007/2467.htm",
+      "notes": "Watch source spot-checked."
+    },
+    {
+      "source_id": "embodiedgen-consortium",
+      "status": "spot_checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://3dgen4robot.github.io/"
+      ],
+      "evidence_url": "https://3dgen4robot.github.io/",
+      "notes": "Watch survey/project surface spot-checked."
+    },
+    {
+      "source_id": "tencent-hunyuan-world",
+      "status": "spot_checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://hyworld.dev/"
+      ],
+      "evidence_url": "https://hyworld.dev/",
+      "notes": "Official HY-World surface spot-checked."
+    },
+    {
+      "source_id": "vla-survey",
+      "status": "spot_checked",
+      "checked_at": "2026-12-14T02:05:00+08:00",
+      "urls_checked": [
+        "https://vla-survey.github.io/"
+      ],
+      "evidence_url": "https://vla-survey.github.io/",
+      "notes": "Survey used only as a discovery index."
+    }
+  ],
+  "query_log": [
+    {
+      "query_id": "Q-A-S",
+      "branch": "A",
+      "query": "submitted 2026-12-01..2026-12-14 articulated assets joints URDF sim-ready physical properties collision stability",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "submitted",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 8,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0001",
+        "CAND-0003",
+        "CAND-0004"
+      ]
+    },
+    {
+      "query_id": "Q-A-U",
+      "branch": "A",
+      "query": "updated 2026-12-01..2026-12-14 articulated assets joints URDF sim-ready physical properties collision stability",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "updated",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 8,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0001",
+        "CAND-0003",
+        "CAND-0004"
+      ]
+    },
+    {
+      "query_id": "Q-A-R",
+      "branch": "A",
+      "query": "release 2026-10-31..2026-12-14 articulated asset code dataset checkpoint demo",
+      "source_url": "https://github.com/search",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "release",
+      "date_from": "2026-10-31",
+      "date_to": "2026-12-14",
+      "results_reviewed": 40,
+      "pages_checked": 2,
+      "stop_reason": "Official project, repository, model and dataset release surfaces reviewed.",
+      "candidate_ids": [
+        "CAND-0001",
+        "CAND-0003",
+        "CAND-0004"
+      ]
+    },
+    {
+      "query_id": "Q-B-S",
+      "branch": "B",
+      "query": "submitted 2026-12-01..2026-12-14 interactive world generation PCG persistent navigable revisitable worlds",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "submitted",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 5,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0002"
+      ]
+    },
+    {
+      "query_id": "Q-B-U",
+      "branch": "B",
+      "query": "updated 2026-12-01..2026-12-14 interactive world generation PCG persistent navigable revisitable worlds",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "updated",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 5,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0002"
+      ]
+    },
+    {
+      "query_id": "Q-B-R",
+      "branch": "B",
+      "query": "release 2026-10-31..2026-12-14 interactive world code weights benchmark demo",
+      "source_url": "https://github.com/search",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "release",
+      "date_from": "2026-10-31",
+      "date_to": "2026-12-14",
+      "results_reviewed": 40,
+      "pages_checked": 2,
+      "stop_reason": "Official project, repository, model and dataset release surfaces reviewed.",
+      "candidate_ids": [
+        "CAND-0002"
+      ]
+    },
+    {
+      "query_id": "Q-C-S",
+      "branch": "C",
+      "query": "submitted 2026-12-01..2026-12-14 spatial intelligence embodied 3D metric multi-view reasoning",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "submitted",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 11,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": []
+    },
+    {
+      "query_id": "Q-C-U",
+      "branch": "C",
+      "query": "updated 2026-12-01..2026-12-14 spatial intelligence embodied 3D metric multi-view reasoning",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "updated",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 11,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": []
+    },
+    {
+      "query_id": "Q-C-R",
+      "branch": "C",
+      "query": "release 2026-10-31..2026-12-14 spatial reasoning benchmark code dataset",
+      "source_url": "https://github.com/search",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "release",
+      "date_from": "2026-10-31",
+      "date_to": "2026-12-14",
+      "results_reviewed": 40,
+      "pages_checked": 2,
+      "stop_reason": "Official project, repository, model and dataset release surfaces reviewed.",
+      "candidate_ids": []
+    },
+    {
+      "query_id": "Q-D-S",
+      "branch": "D",
+      "query": "submitted 2026-12-01..2026-12-14 vision language action world action robot policy",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "submitted",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 100,
+      "pages_checked": 1,
+      "stop_reason": "API cap or relevant identifiers exhausted; stable IDs deduplicated.",
+      "candidate_ids": [
+        "CAND-0005"
+      ]
+    },
+    {
+      "query_id": "Q-D-U",
+      "branch": "D",
+      "query": "updated 2026-12-01..2026-12-14 vision language action world action robot policy",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "updated",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 100,
+      "pages_checked": 1,
+      "stop_reason": "API cap or relevant identifiers exhausted; stable IDs deduplicated.",
+      "candidate_ids": [
+        "CAND-0005"
+      ]
+    },
+    {
+      "query_id": "Q-D-R",
+      "branch": "D",
+      "query": "release 2026-10-31..2026-12-14 VLA WAM code checkpoint robot demo",
+      "source_url": "https://github.com/search",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "release",
+      "date_from": "2026-10-31",
+      "date_to": "2026-12-14",
+      "results_reviewed": 40,
+      "pages_checked": 2,
+      "stop_reason": "Official project, repository, model and dataset release surfaces reviewed.",
+      "candidate_ids": [
+        "CAND-0005"
+      ]
+    },
+    {
+      "query_id": "Q-E-S",
+      "branch": "E",
+      "query": "submitted 2026-12-01..2026-12-14 embodied robot benchmark evaluation infrastructure sim-to-real",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "submitted",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 25,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0003"
+      ]
+    },
+    {
+      "query_id": "Q-E-U",
+      "branch": "E",
+      "query": "updated 2026-12-01..2026-12-14 embodied robot benchmark evaluation infrastructure sim-to-real",
+      "source_url": "https://export.arxiv.org/api/query",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "updated",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-14",
+      "results_reviewed": 25,
+      "pages_checked": 1,
+      "stop_reason": "Returned records reviewed and stable identifiers deduplicated.",
+      "candidate_ids": [
+        "CAND-0003"
+      ]
+    },
+    {
+      "query_id": "Q-E-R",
+      "branch": "E",
+      "query": "release 2026-10-31..2026-12-14 embodied benchmark evaluator dataset code",
+      "source_url": "https://github.com/search",
+      "executed_at": "2026-12-14T02:05:00+08:00",
+      "date_basis": "release",
+      "date_from": "2026-10-31",
+      "date_to": "2026-12-14",
+      "results_reviewed": 40,
+      "pages_checked": 2,
+      "stop_reason": "Official project, repository, model and dataset release surfaces reviewed.",
+      "candidate_ids": [
+        "CAND-0003"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CAND-0001",
+      "query_id": "Q-A-S",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "branch_hint": "A",
+      "source_url": "https://arxiv.org/abs/2612.10470",
+      "source_type": "arxiv",
+      "discovered_from": "Q-A-S",
+      "why_candidate": "Released generation harness, 19,849 programmatic articulated assets, evaluation records and policy checkpoints."
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "query_id": "Q-B-S",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "branch_hint": "B",
+      "source_url": "https://arxiv.org/abs/2612.04759",
+      "source_type": "arxiv",
+      "discovered_from": "Q-B-S",
+      "why_candidate": "Released reader weights, revisit benchmark/data and playable application for place permanence."
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "query_id": "Q-E-S",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "branch_hint": "E",
+      "source_url": "https://arxiv.org/abs/2612.11498",
+      "source_type": "arxiv",
+      "discovered_from": "Q-E-S",
+      "why_candidate": "100-task, 50-scene sim-to-real humanoid benchmark with broad physical asset types."
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "query_id": "Q-A-S",
+      "title": "AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation",
+      "branch_hint": "A",
+      "source_url": "https://arxiv.org/abs/2612.10836",
+      "source_type": "arxiv",
+      "discovered_from": "Q-A-S",
+      "why_candidate": "Joint geometry, articulation and voxel-level affordance generation with real-to-sim-to-real evidence."
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "query_id": "Q-D-S",
+      "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "branch_hint": "D",
+      "source_url": "https://arxiv.org/abs/2612.14455",
+      "source_type": "arxiv",
+      "discovered_from": "Q-D-S",
+      "why_candidate": "Executable URDF/controller self-model interface for frozen VLAs and WAMs."
+    }
+  ],
+  "triage": [
+    {
+      "candidate_id": "CAND-0001",
+      "decision": "analyze",
+      "primary_branch": "A",
+      "reason": "Material released generator/evaluator/data increment with direct asset-pipeline use.",
+      "dedupe_status": "new",
+      "source_quality": "official",
+      "impact_prior": 5,
+      "project_relevance_prior": 5,
+      "revisit_trigger": ""
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "decision": "analyze",
+      "primary_branch": "B",
+      "reason": "Material place-permanence mechanism with released weights, data, benchmark and playable build.",
+      "dedupe_status": "new",
+      "source_quality": "official",
+      "impact_prior": 4,
+      "project_relevance_prior": 5,
+      "revisit_trigger": ""
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "decision": "watchlist",
+      "primary_branch": "E",
+      "reason": "Strong benchmark concept and inspectable official videos, but code/data are explicitly coming soon, capping evidence strength below 4.",
+      "dedupe_status": "new",
+      "source_quality": "official",
+      "impact_prior": 4,
+      "project_relevance_prior": 5,
+      "revisit_trigger": "Revisit when the official benchmark code, assets/tasks and evaluation protocol are released under a usable license."
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "decision": "watchlist",
+      "primary_branch": "A",
+      "reason": "Paper-level method is relevant, but no official reusable implementation/checkpoint and insufficient broad temporal manipulation coverage were found.",
+      "dedupe_status": "new",
+      "source_quality": "primary",
+      "impact_prior": 4,
+      "project_relevance_prior": 4,
+      "revisit_trigger": "Revisit on an official licensed model/code/data release plus representative joint/contact execution videos."
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "decision": "reject",
+      "primary_branch": "D",
+      "reason": "Technically interesting embodiment adaptation, but direct relevance to interactive world generation is below the policy-v2 threshold.",
+      "dedupe_status": "new",
+      "source_quality": "primary",
+      "impact_prior": 4,
+      "project_relevance_prior": 3,
+      "revisit_trigger": ""
+    }
+  ]
+}

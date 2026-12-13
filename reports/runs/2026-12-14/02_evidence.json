@@ -1,0 +1,120 @@
+{
+  "run_id": "2026-12-14",
+  "paper_cards": [
+    {
+      "candidate_id": "CAND-0001",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10470",
+      "paper_ids": {
+        "arxiv": "2612.10470",
+        "project": "https://adonis-galaxy.github.io/RoboCodeVerse/",
+        "github": "https://github.com/Adonis-galaxy/RoboCodeVerse"
+      },
+      "primary_branch": "A",
+      "secondary_branches": [
+        "E"
+      ],
+      "data": "19,849 released programmatic assets across kitchen and general pools; each includes source program, plan, URDF/MJCF package, evaluation records and verified flag, plus released policy checkpoints.",
+      "method": "A planner and coding model write Blender geometry, URDF joints and physics; MuJoCo tests return structured failure reports for iterative repair, after which an independent evaluator checks operability and structural plausibility.",
+      "source_quality": "official",
+      "task": "Generate, verify and use diverse articulated assets as executable programs for manipulation policy training.",
+      "novelty": "Scales code-generated articulated objects through closed-loop simulation verification and demonstrates that asset scale improves both point-cloud policies and a fine-tuned VLA.",
+      "evidence": "Apache-2.0 generation/evaluation code, CC-BY-4.0 assets, policy checkpoints and per-task evaluation records are public; the paper reports 7.5% to 51.0% verified yield with simulation feedback.",
+      "requires_visual_review": true,
+      "requires_temporal_demo": true,
+      "claim_checks": [
+        {
+          "claim": "Code, 19,849 asset records and policy checkpoints were released on 2026-12-07.",
+          "source": "https://github.com/Adonis-galaxy/RoboCodeVerse",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official README, repository layout and licenses inspected."
+        },
+        {
+          "claim": "Released assets carry programs, URDF/MJCF packages, evaluation records and verified flags.",
+          "source": "https://huggingface.co/datasets/RoboCodeVerse/RoboCodeVerse-assets",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official dataset card inspected."
+        },
+        {
+          "claim": "Simulation feedback raises verified rate from 7.5% to 51.0%.",
+          "source": "https://arxiv.org/abs/2612.10470",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Primary abstract/project evidence; author-reported, not independently rerun."
+        }
+      ],
+      "limitations": "Only 4,033/10,000 kitchen and 1,747/9,849 general assets pass the independent verified criterion; held-out third-party test assets are rebuilt rather than redistributed; real-robot evidence is limited.",
+      "project_relevance": "Direct generator, simulator gate, asset corpus and policy-data baseline for prompt-to-interactive furnished building pipelines."
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.04759",
+      "paper_ids": {
+        "arxiv": "2612.04759",
+        "project": "https://bincver.github.io/nostos",
+        "github": "https://github.com/BinCVER/nostos"
+      },
+      "primary_branch": "B",
+      "secondary_branches": [
+        "E"
+      ],
+      "data": "Nostos-Bench contains prompts, camera paths, seeds, generated videos and per-trial scores for third-person game, CARLA and first-person revisit settings; training data are also public.",
+      "method": "A lightweight reader retrieves past views by 3D frustum overlap, warps them into the current camera and injects reliable static structure into high-noise diffusion steps while Null-slotted attention avoids freezing moving actors.",
+      "source_quality": "official",
+      "task": "Maintain static place identity when a user leaves and later revisits a generated interactive video world.",
+      "novelty": "Defines and directly targets place permanence with view-aligned projective memory while preserving the frozen streaming world model and dynamic foreground motion.",
+      "evidence": "Official weights, benchmark/data and a Windows 11 interactive build are public; the paper reports large revisit PSNR/LPIPS improvements over frozen Hy-Nomas and other online baselines.",
+      "requires_visual_review": true,
+      "requires_temporal_demo": true,
+      "claim_checks": [
+        {
+          "claim": "Reader weights, revisit benchmark, training data and a quantized playable Windows build are public.",
+          "source": "https://github.com/BinCVER/nostos",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Official release links and dated update log inspected."
+        },
+        {
+          "claim": "Nostos raises third-person revisit background PSNR from 10.78 to 16.46 dB.",
+          "source": "https://arxiv.org/abs/2612.04759",
+          "status": "verified",
+          "used_for_acceptance": true,
+          "notes": "Primary paper result; author-reported and not independently rerun."
+        }
+      ],
+      "limitations": "Training/inference code remains coming soon; the consumer build is quantized and below paper quality; generation is far from real time (about 42 s per 2 s segment at 1280x704 on RTX 4090).",
+      "project_relevance": "Direct memory module and benchmark for testing whether generated buildings retain rooms, facades and landmarks after navigation loops while agents and vehicles remain dynamic."
+    }
+  ],
+  "demo_cards": [
+    {
+      "candidate_id": "CAND-0001",
+      "project_url": "https://adonis-galaxy.github.io/RoboCodeVerse/",
+      "code_url": "https://github.com/Adonis-galaxy/RoboCodeVerse",
+      "demo_url": "https://adonis-galaxy.github.io/RoboCodeVerse/assets/video/demo/RoboCodeVerse_demo.mp4",
+      "checkpoint_url": "https://huggingface.co/RoboCodeVerse/RoboCodeVerse-policy",
+      "leaderboard_url": "",
+      "demo_score": 5,
+      "demo_notes": "Full 59.97 s official overview plus paired failure/repair and representative Franka/VLA clips were downloaded and frame-inspected.",
+      "verification_status": "verified"
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "project_url": "https://bincver.github.io/nostos",
+      "code_url": "https://github.com/BinCVER/nostos",
+      "demo_url": "https://github.com/user-attachments/assets/be516081-8c7f-4dbe-9f04-27fb47f4808e",
+      "checkpoint_url": "https://huggingface.co/laputazz/nostos",
+      "leaderboard_url": "",
+      "demo_score": 4,
+      "demo_notes": "Full 140.08 s official leave-explore-return video was inspected; exact return panels compare baseline drift with retained Nostos backgrounds across snow, city and driving loops.",
+      "verification_status": "verified"
+    }
+  ]
+}
